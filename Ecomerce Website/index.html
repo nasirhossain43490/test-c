@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+
+ <h7>Welcome to My Shop</h7>
+  <div id="products"></div>
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple eCommerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MyShop</h1>
+    <div class="cart">
+      🛒 Cart (<span id="cart-count">0</span>)
+    </div>
+  </header>
+
+  <main>
+    <section class="products">
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product 1">
+        <h2>Product 1</h2>
+        <p>$19.99</p>
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product 2">
+        <h2>Product 2</h2>
+        <p>$29.99</p>
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product 3">
+        <h2>Product 3</h2>
+        <p>$39.99</p>
+        <button onclick="addToCart()">Add to Cart</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+
+  let cartCount = 0;
+
+function addToCart() {
+  cartCount++;
+  document.getElementById('cart-count').textContent = cartCount;
+}
+
+</body>
+</html>
+
+
+</body>
+</html>
